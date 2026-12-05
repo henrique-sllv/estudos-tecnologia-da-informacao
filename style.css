@@ -1,30 +1,80 @@
+@charset "utf-8";
+@font-face {
+    font-family:teste;
+    src: url(03-assets/fontes/JMH\ Typewriter-Black.ttf);
+}
+:root{
+    --cor0: #B0B0B0;
+    --cor1: #000000;
+    --cor2: #FFFFFF;
+
+    --fonte-padrao: arial, verdana, helvetica, sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
 body{
-    background-color: #f8f5f0;
-    margin: 10px;
-    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cor0);
+    font-family: var(--fonte-padrao);
 }
 
+/* Header*/
+header{
+    background-image: linear-gradient(to bottom, var(--cor1) 80%,transparent);
+    color: var(--cor2);
+    padding: 36px 16px 56px 16px;
+    min-height: 130px;
+    text-align: center;
+}
+
+header h1{
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-family: teste;
+}
+
+header p{
+    font-size: 1em;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+
+/*main*/
 main{
-    background-color: #0f0f0f;
-    margin: 30px ;
-    padding: 10px;
-    border-radius:20px ;
-    box-shadow: 1px 2px 3px ;
+    background-color: var(--cor2);
+    margin: auto;
+    padding: 20px;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.315);
+    border-radius: 10px;
+    margin-top: -40px;
+    width: 90%;
+    max-width: 1000px;
 }
 
-
-a{
-    color:#00438f;
+main div.tecnologia{
+    background-color:var(--cor2);
+    border-style: solid;
+    border-radius: 10px;
+    padding: 34px 6px 3px 6px;
+    width: 160px;
+    height: 120px;
+    box-shadow: 1px 3px 5px black;
+    text-align: center;
+    display: inline-block;
 }
 
-h1, h2, h3, h4, h5, h6{
-    color: #03096e;
+main a{
+    color: black;
+    text-decoration: none;
 }
 
-ul,li{
-    font-size: 17px;
-}
-
-p{
-    font-size: 17px;
+/*footer*/
+footer{
+    text-align: center;
 }
