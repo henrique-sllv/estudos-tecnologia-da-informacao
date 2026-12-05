@@ -17,8 +17,8 @@ Nesta segunda etapa, o foco é se aprofundar um pouco mais no mundo do css, abre
 - [x] **Tipografia:** Famílias de fontes, tamanhos, pesos e legibilidade para textos na web.
 - [x] **Pseudo-classes:** Estilização de elementos baseada em estados.
 - [x] **Pseudo-elementos:** Estilização de partes específicas de um elemento.
-- [ ] **Modelo de caixa (Box Model):** O funcionamento de margens, bordas, preenchimentos e largura dos elementos.
-- [ ] **Variáveis em CSS:** Criação e reutilização de valores personalizados com propriedades customizadas.
+- [x] **Modelo de caixa (Box Model):** O funcionamento de margens, bordas, preenchimentos e largura dos elementos.
+- [x] **Variáveis em CSS:** Criação e reutilização de valores personalizados com propriedades customizadas.
 ---
 
 ## 🛠️ Tecnologias Utilizadas
