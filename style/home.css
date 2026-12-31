@@ -1,7 +1,7 @@
 @charset "utf-8";
 @font-face {
-    font-family:teste;
-    src: url(03-assets/fontes/JMH\ Typewriter-Black.ttf);
+    font-family:font;
+    src: url(../03-assets/fontes/JMH-Typewriter-Black.ttf);
 }
 :root{
     --cor0: #B0B0B0;
@@ -34,7 +34,7 @@ header{
 header h1{
     font-size: 2.5em;
     margin-bottom: 10px;
-    font-family: teste;
+    font-family: font;
 }
 
 header p{
@@ -50,6 +50,7 @@ main{
     background-color: var(--cor2);
     margin: auto;
     padding: 20px;
+     border: solid black;
     box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.315);
     border-radius: 10px;
     margin-top: -40px;
@@ -57,16 +58,48 @@ main{
     max-width: 1000px;
 }
 
+main h2{
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 1px 3px 3px rgba(0, 0, 0, 0.315);
+
+}
+
+main li{
+    margin-bottom: 5px;
+    list-style:inside;
+}
+
+main p{
+    margin-bottom: 10px;
+}
+
+main div.caixa{
+    box-shadow: 1px 5px 3px rgba(0, 0, 0, 0.329);
+    padding: 10px;
+}
+
 main div.tecnologia{
     background-color:var(--cor2);
     border-style: solid;
     border-radius: 10px;
-    padding: 34px 6px 3px 6px;
-    width: 160px;
-    height: 120px;
+    padding: 5px 6px 6px 6px;
+    width: 250px;
+    height: 35px;
     box-shadow: 1px 3px 5px black;
     text-align: center;
     display: inline-block;
+}
+main h3 > img{
+    width: 50px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+
+main div.tecnologia:hover{
+    background-color: var(--cor0);
+    transition-duration: 0.5s;
 }
 
 main a{
@@ -74,7 +107,19 @@ main a{
     text-decoration: none;
 }
 
+main a:hover{
+    color: blue;
+}
+
 /*footer*/
 footer{
     text-align: center;
+    margin-top: 10px;
+    padding: 3px;
+    font-weight: bold;
+    
+}
+
+footer:hover{
+    text-decoration: underline;
 }
